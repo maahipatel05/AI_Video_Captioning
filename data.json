@@ -1,0 +1,221 @@
+[
+    {
+        "word": " Hello  everyone!  My  name  is",
+        "start": 0.0,
+        "end": 2.18,
+        "textcontents": [
+            {
+                "word": " Hello",
+                "start": 0.0,
+                "end": 0.82
+            },
+            {
+                "word": " everyone!",
+                "start": 0.82,
+                "end": 1.12
+            },
+            {
+                "word": " My",
+                "start": 1.3,
+                "end": 1.86
+            },
+            {
+                "word": " name",
+                "start": 1.86,
+                "end": 2.04
+            },
+            {
+                "word": " is",
+                "start": 2.04,
+                "end": 2.18
+            }
+        ]
+    },
+    {
+        "word": " Ram  Sree  and  welcome  to  my",
+        "start": 2.18,
+        "end": 3.58,
+        "textcontents": [
+            {
+                "word": " Ram",
+                "start": 2.18,
+                "end": 2.36
+            },
+            {
+                "word": " Sree",
+                "start": 2.36,
+                "end": 2.64
+            },
+            {
+                "word": " and",
+                "start": 2.64,
+                "end": 2.86
+            },
+            {
+                "word": " welcome",
+                "start": 2.86,
+                "end": 3.18
+            },
+            {
+                "word": " to",
+                "start": 3.18,
+                "end": 3.44
+            },
+            {
+                "word": " my",
+                "start": 3.44,
+                "end": 3.58
+            }
+        ]
+    },
+    {
+        "word": " YouTube  channel.  In  this  YouTube",
+        "start": 3.58,
+        "end": 5.32,
+        "textcontents": [
+            {
+                "word": " YouTube",
+                "start": 3.58,
+                "end": 3.76
+            },
+            {
+                "word": " channel.",
+                "start": 3.76,
+                "end": 4.24
+            },
+            {
+                "word": " In",
+                "start": 4.42,
+                "end": 4.88
+            },
+            {
+                "word": " this",
+                "start": 4.88,
+                "end": 5.08
+            },
+            {
+                "word": " YouTube",
+                "start": 5.08,
+                "end": 5.32
+            }
+        ]
+    },
+    {
+        "word": " channel,  I  share  my  learnings",
+        "start": 5.32,
+        "end": 7.1,
+        "textcontents": [
+            {
+                "word": " channel,",
+                "start": 5.32,
+                "end": 5.74
+            },
+            {
+                "word": " I",
+                "start": 5.82,
+                "end": 5.94
+            },
+            {
+                "word": " share",
+                "start": 5.94,
+                "end": 6.2
+            },
+            {
+                "word": " my",
+                "start": 6.2,
+                "end": 6.46
+            },
+            {
+                "word": " learnings",
+                "start": 6.46,
+                "end": 7.1
+            }
+        ]
+    },
+    {
+        "word": " from  building  3  AI  SaaS  apps",
+        "start": 7.1,
+        "end": 8.92,
+        "textcontents": [
+            {
+                "word": " from",
+                "start": 7.1,
+                "end": 7.2
+            },
+            {
+                "word": " building",
+                "start": 7.2,
+                "end": 7.52
+            },
+            {
+                "word": " 3",
+                "start": 7.52,
+                "end": 7.82
+            },
+            {
+                "word": " AI",
+                "start": 7.82,
+                "end": 8.24
+            },
+            {
+                "word": " SaaS",
+                "start": 8.24,
+                "end": 8.48
+            },
+            {
+                "word": " apps",
+                "start": 8.48,
+                "end": 8.92
+            }
+        ]
+    },
+    {
+        "word": " supermeme .ai,  question .ai  and",
+        "start": 9.6,
+        "end": 12.48,
+        "textcontents": [
+            {
+                "word": " supermeme",
+                "start": 9.6,
+                "end": 10.18
+            },
+            {
+                "word": ".ai,",
+                "start": 10.18,
+                "end": 10.66
+            },
+            {
+                "word": " question",
+                "start": 10.86,
+                "end": 11.26
+            },
+            {
+                "word": ".ai",
+                "start": 11.26,
+                "end": 11.94
+            },
+            {
+                "word": " and",
+                "start": 11.94,
+                "end": 12.48
+            }
+        ]
+    },
+    {
+        "word": " supertranslate .ai",
+        "start": 12.48,
+        "end": 13.8,
+        "textcontents": [
+            {
+                "word": " supertranslate",
+                "start": 12.48,
+                "end": 13.28
+            },
+            {
+                "word": ".ai",
+                "start": 13.28,
+                "end": 13.8
+            }
+        ]
+    }
+]
